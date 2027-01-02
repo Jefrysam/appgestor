@@ -177,7 +177,7 @@ Analiza de forma determinista el `SystemSnapshot` actual, la lista de `ProcessIn
 - **Visual Studio Build Tools** (C++ x64/x86) y **WebView2** (incluido en Windows 10/11)
 
 ### Comandos principales
-Desde la raíz del proyecto (`c:\Users\Jefry\Documents\proyectos\appgestor`):
+Desde la raíz del proyecto (`c:\Users\usser\Downloads\appgestor`):
 
 ```powershell
 # Instalar dependencias frontend
